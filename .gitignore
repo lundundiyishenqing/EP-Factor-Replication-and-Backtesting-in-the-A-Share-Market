@@ -1,0 +1,26 @@
+# Keep vendor data and stock-level inputs local.
+/AShareEODPrices/
+/AShareEODDerivativeIndicator/
+/AShareIndustriesClassCITICS.csv
+/AIndexEODPrices.csv
+/backtest/Input/*.csv
+/backtest/Input/*.xlsx
+*.pkl
+
+# Generated reports, original data dictionaries and working notes
+/backtest/Output/*
+!/backtest/Output/.gitkeep
+/docs/
+
+# Local environments, editor settings and macOS metadata
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.log
+~$*
+.env
+.env.*
+.idea/
+.vscode/
+.ipynb_checkpoints/
