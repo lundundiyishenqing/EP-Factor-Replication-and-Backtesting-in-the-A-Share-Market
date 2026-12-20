@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+Input/*.pkl
+Output/*
+!Output/.gitkeep
+~$*.xlsx
